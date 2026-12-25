@@ -1,0 +1,17 @@
+{
+ "name": "uab_adabn",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, target accuracy above the source-only model",
+ "metric": "target test accuracy",
+ "value": 0.6956,
+ "chance": 0.0254,
+ "first10_loss": 1.00285,
+ "last10_loss": 0.07467,
+ "gpu_h": 0.003,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:59",
+ "notes": "AdaBN (Li et al. 2016): source model, then all BatchNorm statistics recomputed on the target images (no gradient step on target); source 26716 labelled, target 26716 unlabelled corrupted, test 6699; seed 777"
+}
